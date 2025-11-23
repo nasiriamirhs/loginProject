@@ -1,0 +1,24 @@
+.LP {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height:100vh;
+    overflow: hidden;
+    box-sizing: border-box;
+    background-color: #F2F2F2;
+}
+.langBtn {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    background: none;
+    border: none;
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+}
+.langIcon {
+    height: 100%;
+    width: 100%;
+}

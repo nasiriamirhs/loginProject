@@ -1,0 +1,34 @@
+@font-face {
+    font-family: vazir;
+    src: url(./assets/Vazirmatn-Medium.woff2);
+}
+
+@font-face {
+    font-family: vazirBold;
+    src: url(./assets/Vazirmatn-Bold.woff2);
+}
+
+.fa {
+    font-family: vazir;
+}
+
+.faBold {
+    font-family: vazirBold;
+}
+.ltr {
+    margin-right: 0%;
+    margin-left: 10%;
+}
+
+.rtl {
+    direction: rtl;
+    text-align: right;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: vazir;
+}
